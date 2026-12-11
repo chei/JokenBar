@@ -269,7 +269,7 @@ private struct SettingsView: View {
                     .scrollDisabled(true)
                     .frame(height: CGFloat(model.accounts.count) * 26)
                     if model.accounts.count > 1 {
-                        Text("Drag to reorder · the top account is shown in the menu bar")
+                        Text("Drag to reorder · the menu bar uses the same order")
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }

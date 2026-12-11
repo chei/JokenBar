@@ -173,7 +173,7 @@ final class AppModel: ObservableObject {
         accounts.flatMap(\.organizations).filter { $0.displayName == org.displayName }.count > 1
     }
 
-    /// Drag-to-reorder in settings; the order also decides the menu bar org.
+    /// Drag-to-reorder in settings; the menu bar headlines follow the same order.
     func moveAccounts(from source: IndexSet, to destination: Int) {
         accounts.move(fromOffsets: source, toOffset: destination)
         saveAccounts()
